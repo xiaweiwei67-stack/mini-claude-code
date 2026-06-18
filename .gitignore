@@ -1,0 +1,12 @@
+# 密钥，绝对不要提交
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器
+.idea/
+.vscode/
